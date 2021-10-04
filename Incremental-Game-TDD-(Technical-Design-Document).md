@@ -49,4 +49,4 @@
 <a href="">6. Reusable Code</a><br>
 
 ## 1. Introduction
-&emsp;&emsp;&emsp;Incremental Game adalah clicker game dimana player mengklik koin yang terdapat dalam gameplay untuk mendapatkan gold yang dapat digunakan untuk<br> &emsp;&ensp;mengupgrade resources yang ada. Jumlah gold yang didapat meningkat sesuai dengan jenis resource yang diupgrade. Game ini menggunakan script time yang<br> &emsp;&ensp;membuat gold bertambah setiap detiknya. Progress permainan secara otomatis tersimpan dalam penyimpanan lokal maupun cloud dan player bisa memilih untuk load<br> &emsp;&ensp;progress dari penyimpanan lokal maupun cloud.
+Incremental Game adalah clicker game dimana player mengklik koin yang terdapat dalam gameplay untuk mendapatkan gold yang dapat digunakan untuk mengupgrade resources yang ada. Jumlah gold yang didapat meningkat sesuai dengan jenis resource yang diupgrade. Game ini menggunakan script time yang membuat gold bertambah setiap detiknya. Progress permainan secara otomatis tersimpan dalam penyimpanan lokal maupun cloud dan player bisa memilih untuk load progress dari penyimpanan lokal maupun cloud.
