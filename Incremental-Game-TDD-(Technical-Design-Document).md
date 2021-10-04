@@ -28,7 +28,7 @@
 
 ## Table of Content
 <a href="https://github.com/Andre17190177/Game-Programming-Chapter-8/wiki/Incremental-Game-TDD-(Technical-Design-Document)#content-version-history-">Content Version History</a><br>
-<a href="">1. Introduction</a><br>
+<a href="https://github.com/Andre17190177/Game-Programming-Chapter-8/wiki/Incremental-Game-TDD-(Technical-Design-Document)#1-introduction">1. Introduction</a><br>
 &emsp;<a href="">1.1 Purpose & Objective</a><br>
 &emsp;<a href="">1.2 Project Scope</a><br>
 <a href="">2. Technical Overview</a><br>
