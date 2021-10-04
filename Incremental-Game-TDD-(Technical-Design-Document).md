@@ -62,3 +62,62 @@ Fitur - fitur yang terdapat dalam game ini antara lain:
 * Mengupgrade resource
 * Menambahkan gold per detik
 * Load/save progress (Local & Cloud)
+
+## 2. Technical Overview
+### 2.1 Target System Requirements
+<b>Platform/OS :</b> Android <br>
+<b>RAM &emsp;&emsp;&emsp;&ensp;:</b> 1GB
+
+### 2.2 Tools Used
+<table border="1">
+ <tr>
+  <th>Users</th>
+  <th>Tool</th>
+  <th>Use</th>
+ </tr>
+ <tr>
+  <td>Programmer</td>
+  <td>Android SDK</td>
+  <td>Blank</td>
+ </tr>
+ <tr>
+  <td>Programmer</td>
+  <td>Unity</td>
+  <td>Ver 2018.3.3f1</td>
+ </tr>
+</table>
+
+### 2.3 Engines & Middleware
+Game ini akan dibuat menggunakan Unity 2D game engine
+
+### 2.4 File Format
+<table border="1">
+ <tr>
+  <td>Sprite</td>
+  <td>.png</td>
+  <td>Sprites used in game</td>
+ </tr>
+ <tr>
+  <td>Sounds</td>
+  <td>.wav</td>
+  <td>Background music & sfx used in game</td>
+ </tr>
+ <tr>
+  <td>Code Script</td>
+  <td>.cs</td>
+  <td>Game script</td>
+ </tr>
+</table>
+
+### 2.5 Technical Code
+<b> 2.5.1 Technical Specification</b> <br>
+<table border="1">
+ <tr>
+  <td>Platform :</td>
+  <td>Android Mobile</td>
+ </tr>
+ <tr>
+  <td>Programming Language :</td>
+  <td>C#</td>
+ </tr>
+</table>
