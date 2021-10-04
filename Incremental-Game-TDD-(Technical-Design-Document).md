@@ -50,3 +50,15 @@
 
 ## 1. Introduction
 Incremental Game adalah clicker game dimana player mengklik koin yang terdapat dalam gameplay untuk mendapatkan gold yang dapat digunakan untuk mengupgrade resources yang ada. Jumlah gold yang didapat meningkat sesuai dengan jenis resource yang diupgrade. Game ini menggunakan script time yang membuat gold bertambah setiap detiknya. Progress permainan secara otomatis tersimpan dalam penyimpanan lokal maupun cloud dan player bisa memilih untuk load progress dari penyimpanan lokal maupun cloud.
+
+### 1.1 Purpose & Objective
+Incremental Game ditargetkan bagi para penggemar clicker game untuk dimainkan di waktu senggang mereka. Tujuan utama dari game ini adalah mengumpulkan gold sebanyak banyaknya untuk mengupgrade resource yang ada. Pemain menklik koin yang terdapat dalam gameplay untuk mendapatakan gold yang digunakan untuk mengupgrade resource yang ada. Semakin tinggi level resource, semakin besar jumlah gold yang didapat tiap klik dan tiap detiknya.
+
+### 1.2 Project Scope
+Fitur - fitur yang terdapat dalam game ini antara lain:
+* Menambahkan gold per klik
+* Background music
+* Sound Effect
+* Mengupgrade resource
+* Menambahkan gold per detik
+* Load/save progress (Local & Cloud)
