@@ -137,4 +137,4 @@ Membuat script untuk menambahkan jenis resource dengan fungsi yang mengatur besa
 Script untuk menambahkan jenis resource dengan fungsi yang mengatur besarnya output gold dikalikan dengan level resource akan digunakan untuk menambahkan gold sesuai dengan jenis resources yang diupgrade, yang nantinya akan ditambahkan ke dalam komponen resource prefabs yang ada
 
 ## 4. Technical Design
-![](https://drive.google.com/file/d/1tLpqxDgiOVRjjedOKptkLYP3QQb6F28h/view?usp=sharing)
+### 4.1 Class Diagram
