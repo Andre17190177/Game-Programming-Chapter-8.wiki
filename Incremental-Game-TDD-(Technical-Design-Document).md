@@ -40,7 +40,7 @@
 <a href="https://github.com/Andre17190177/Game-Programming-Chapter-8/wiki/Incremental-Game-TDD-(Technical-Design-Document)#3-technical-feature">3. Technical Feature</a><br>
 &emsp;<a href="https://github.com/Andre17190177/Game-Programming-Chapter-8/wiki/Incremental-Game-TDD-(Technical-Design-Document)#31-gold-bertambah-setiap-detik-dan-setiap-klik">3.1 Gold bertambah setiap detik dan setiap klik</a><br>
 &emsp;<a href="https://github.com/Andre17190177/Game-Programming-Chapter-8/wiki/Incremental-Game-TDD-(Technical-Design-Document)#32-jumlah-gold-bertambah-sesuai-dengan-level-jenis-resource-yang-diupgrade">3.2 Jumlah Gold bertambah sesuai dengan level jenis resource yang diupgrade</a><br>
-<a href="">4. Technical Design</a><br>
+<a href="https://github.com/Andre17190177/Game-Programming-Chapter-8/wiki/Incremental-Game-TDD-(Technical-Design-Document)#4-technical-design">4. Technical Design</a><br>
 &emsp;<a href="">4.1 Class Diagram</a><br>
 &emsp;<a href="">4.2 Activity Diagram</a><br>
 <a href="">5. Administrative Data</a><br>
