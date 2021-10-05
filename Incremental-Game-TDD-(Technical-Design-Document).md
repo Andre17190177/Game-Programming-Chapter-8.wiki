@@ -42,7 +42,7 @@
 &emsp;<a href="https://github.com/Andre17190177/Game-Programming-Chapter-8/wiki/Incremental-Game-TDD-(Technical-Design-Document)#32-jumlah-gold-bertambah-sesuai-dengan-level-jenis-resource-yang-diupgrade">3.2 Jumlah Gold bertambah sesuai dengan level jenis resource yang diupgrade</a><br>
 <a href="https://github.com/Andre17190177/Game-Programming-Chapter-8/wiki/Incremental-Game-TDD-(Technical-Design-Document)#4-technical-design">4. Technical Design</a><br>
 &emsp;<a href="https://github.com/Andre17190177/Game-Programming-Chapter-8/wiki/Incremental-Game-TDD-(Technical-Design-Document)#41-class-diagram">4.1 Class Diagram</a><br>
-&emsp;<a href="">4.2 Activity Diagram</a><br>
+&emsp;<a href="https://github.com/Andre17190177/Game-Programming-Chapter-8/wiki/Incremental-Game-TDD-(Technical-Design-Document)#42-activity-diagram">4.2 Activity Diagram</a><br>
 <a href="">5. Administrative Data</a><br>
 &emsp;<a href="">5.1 Google Firebase</a><br>
 &emsp;<a href="">5.2 Other</a><br>
@@ -142,3 +142,52 @@ Script untuk menambahkan jenis resource dengan fungsi yang mengatur besarnya out
 
 ### 4.2 Activity Diagram
 ![Activity Diagram](https://user-images.githubusercontent.com/89960244/136023859-8ad61528-c31e-48ed-b571-b92350309ee9.jpg)
+
+## 5. Administrative Data
+### 5.1 Google Firebase
+<table border="1">
+ <tr>
+  <th>Item</th>
+  <th>Value</th>
+  <th>Note</th>
+ </tr>
+ <tr>
+  <td>Domain name</td>
+  <td>firebase.google.com</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Username</td>
+  <td>andreas1439setiawan@gmail.com</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Password</td>
+  <td>*********</td>
+  <td></td>
+ </tr>
+</table>
+
+### 5.2 Github
+<table border="1">
+ <tr>
+  <th>Item</th>
+  <th>Value</th>
+  <th>Note</th>
+ </tr>
+ <tr>
+  <td>Domain name</td>
+  <td>github.com</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Username</td>
+  <td>andreas1439setiawan@gmail.com</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Password</td>
+  <td>*********</td>
+  <td></td>
+ </tr>
+</table>
