@@ -65,7 +65,7 @@ Fitur - fitur yang terdapat dalam game ini antara lain:
 
 ## 2. Technical Overview
 ### 2.1 Target System Requirements
-<b>Platform/OS :</b> Android <br>
+<b>Platform/OS :</b> Android 4.1 API level 16 <br>
 <b>RAM &emsp;&emsp;&emsp;&ensp;:</b> 1GB
 
 ### 2.2 Tools Used
@@ -77,8 +77,8 @@ Fitur - fitur yang terdapat dalam game ini antara lain:
  </tr>
  <tr>
   <td>Programmer</td>
-  <td>Android SDK</td>
-  <td>Blank</td>
+  <td>Android SDK Build Tool</td>
+  <td>Ver 28.0.3</td>
  </tr>
  <tr>
   <td>Programmer</td>
@@ -88,7 +88,7 @@ Fitur - fitur yang terdapat dalam game ini antara lain:
 </table>
 
 ### 2.3 Engines & Middleware
-Game ini akan dibuat menggunakan Unity 2D game engine
+Game ini akan dibuat menggunakan Unity 2D game engine, seluruh komponen dalam game ini ditampilkan pada UI Panel dan digenerate menggunakan script dan prefabs
 
 ### 2.4 File Format
 <table border="1">
@@ -121,3 +121,19 @@ Game ini akan dibuat menggunakan Unity 2D game engine
   <td>C#</td>
  </tr>
 </table>
+
+## 3. Technical Feature
+### 3.1 Gold bertambah setiap detik dan setiap klik
+Gold yang player dapatkan bertambah setiap detik dan setiap klik <br><br>
+<b>3.1.1 Implementation 1 - Collect Per Second & Collect by Tap</b> <br>
+Membuat script dengan fungsi menambahkan gold setiap detik dan menambahkan gold setiap klik <br><br>
+<b>3.1.2 Selected Implementation</b> <br>
+Script dengan fungsi menambahkan gold tiap detik dan tiap klik akan digunakan untuk mengupdate jumlah gold yang dimiliki sesuai dengan waktu dan jumlah klik yang telah dilakukan
+### 3.2 Jumlah Gold bertambah sesuai dengan level jenis resource yang diupgrade
+Jumlah Gold yang player dapatkan setiap detik dan setiap klik dipengaruhi oleh jenis resource yang player upgrade dan akan terus meningkat sesuai dengan levelnya <br><br>
+<b>3.2.1 Implementation 1 - Resource Controller</b> <br>
+Membuat script untuk menambahkan jenis resource dengan fungsi yang mengatur besarnya output gold dikalikan dengan level resource <br><br>
+<b>3.2.2 Selected Implementation</b> <br>
+Script untuk menambahkan jenis resource dengan fungsi yang mengatur besarnya output gold dikalikan dengan level resource akan digunakan untuk menambahkan gold sesuai dengan jenis resources yang diupgrade, yang nantinya akan ditambahkan ke dalam komponen resource prefabs yang ada
+
+## 4. Technical Design
