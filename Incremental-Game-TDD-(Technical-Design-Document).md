@@ -138,3 +138,4 @@ Script untuk menambahkan jenis resource dengan fungsi yang mengatur besarnya out
 
 ## 4. Technical Design
 ### 4.1 Class Diagram
+![GameManager](https://user-images.githubusercontent.com/89960244/136012585-828a4bbf-64f5-4455-ba8b-e9387abf88bd.jpg)
