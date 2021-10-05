@@ -45,7 +45,7 @@
 &emsp;<a href="https://github.com/Andre17190177/Game-Programming-Chapter-8/wiki/Incremental-Game-TDD-(Technical-Design-Document)#42-activity-diagram">4.2 Activity Diagram</a><br>
 <a href="https://github.com/Andre17190177/Game-Programming-Chapter-8/wiki/Incremental-Game-TDD-(Technical-Design-Document)#5-administrative-data">5. Administrative Data</a><br>
 &emsp;<a href="https://github.com/Andre17190177/Game-Programming-Chapter-8/wiki/Incremental-Game-TDD-(Technical-Design-Document)#51-google-firebase">5.1 Google Firebase</a><br>
-&emsp;<a href="">5.2 Other</a><br>
+&emsp;<a href="https://github.com/Andre17190177/Game-Programming-Chapter-8/wiki/Incremental-Game-TDD-(Technical-Design-Document)#52-github">5.2 Github</a><br>
 <a href="">6. Reusable Code</a><br>
 
 ## 1. Introduction
