@@ -182,7 +182,7 @@ Script untuk menambahkan jenis resource dengan fungsi yang mengatur besarnya out
  </tr>
  <tr>
   <td>Username</td>
-  <td>andreas1439setiawan@gmail.com</td>
+  <td>andre17190177</td>
   <td></td>
  </tr>
  <tr>
