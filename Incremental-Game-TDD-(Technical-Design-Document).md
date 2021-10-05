@@ -141,3 +141,4 @@ Script untuk menambahkan jenis resource dengan fungsi yang mengatur besarnya out
 ![GameManager](https://user-images.githubusercontent.com/89960244/136012585-828a4bbf-64f5-4455-ba8b-e9387abf88bd.jpg)
 
 ### 4.2 Activity Diagram
+![Activity Diagram](https://user-images.githubusercontent.com/89960244/136023859-8ad61528-c31e-48ed-b571-b92350309ee9.jpg)
