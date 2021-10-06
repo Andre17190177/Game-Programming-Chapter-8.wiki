@@ -48,7 +48,7 @@
 &emsp;<a href="https://github.com/Andre17190177/Game-Programming-Chapter-8/wiki/Incremental-Game-TDD-(Technical-Design-Document)#52-github">5.2 Github</a><br>
 &emsp;<a href="https://github.com/Andre17190177/Game-Programming-Chapter-8/wiki/Incremental-Game-TDD-(Technical-Design-Document)#53-storage-bucket">5.3 Storage Bucket</a><br>
 <a href="https://github.com/Andre17190177/Game-Programming-Chapter-8/wiki/Incremental-Game-TDD-(Technical-Design-Document)#6-reusable-codes">6. Reusable Code</a><br>
-&emsp;<a href="https://github.com/Andre17190177/Game-Programming-Chapter-8/wiki/Incremental-Game-TDD-(Technical-Design-Document)#53-storage-bucket">6.1 Save/Load User Progress (Local & Cloud) Module</a><br>
+&emsp;<a href="https://github.com/Andre17190177/Game-Programming-Chapter-8/wiki/Incremental-Game-TDD-(Technical-Design-Document)#61-saveload-user-progress-local--cloud-module">6.1 Save/Load User Progress (Local & Cloud) Module</a><br>
 
 ## 1. Introduction
 Incremental Game adalah clicker game dimana player mengklik koin yang terdapat dalam gameplay untuk mendapatkan gold yang dapat digunakan untuk mengupgrade resources yang ada. Jumlah gold yang didapat meningkat sesuai dengan jenis resource yang diupgrade. Game ini menggunakan script time yang membuat gold bertambah setiap detiknya. Progress permainan secara otomatis tersimpan dalam penyimpanan lokal maupun cloud dan player bisa memilih untuk load progress dari penyimpanan lokal maupun cloud.
