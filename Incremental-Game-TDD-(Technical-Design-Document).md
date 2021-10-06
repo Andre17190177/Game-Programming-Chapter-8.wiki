@@ -192,6 +192,20 @@ Script untuk menambahkan jenis resource dengan fungsi yang mengatur besarnya out
  </tr>
 </table>
 
+### 5.3 Storage Bucket
+<table border="1">
+ <tr>
+  <th>Item</th>
+  <th>Value</th>
+  <th>Note</th>
+ </tr>
+ <tr>
+  <td>Domain name</td>
+  <td>dilo---incremental-game-9819d.appspot.com</td>
+  <td></td>
+ </tr>
+</table>
+
 ## 6. Reusable Codes
 ### 6.1 Save/Load User Progress (Local & Cloud) Module
 <b>6.1.1 Description</b><br>
